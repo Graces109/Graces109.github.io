@@ -402,6 +402,12 @@
         max-width: 100%;
       }
     }
+    .ov-search { position: relative; margin: 0 0 18px; display: flex; align-items: center; }
+    .ov-search .bi-search { position: absolute; left: 14px; font-size: 16px; color: #9aa7b3; pointer-events: none; }
+    .ov-search input { width: 100%; padding: 11px 44px 11px 40px; border: 1px solid #e2e8ef; border-radius: 8px; font-size: 14px; color: #22303c; background: #fff; outline: none; transition: border-color .2s, box-shadow .2s; }
+    .ov-search input:focus { border-color: #0a6aa8; box-shadow: 0 0 0 3px rgba(10,106,168,.12); }
+    .ov-search-clear { position: absolute; right: 10px; border: 0; background: transparent; color: #9aa7b3; cursor: pointer; padding: 6px; line-height: 1; font-size: 16px; }
+    .ov-search-clear:hover { color: #22303c; }
   </style>
 </head>
 
@@ -508,6 +514,11 @@
                 <h3>Product Overview</h3>
                 <span class="ov-count" id="ov-count">Loading...</span>
                 <button class="btn-all" id="ov-all" style="display:none;">All Products</button>
+              </div>
+              <div class="ov-search">
+                <i class="bi bi-search"></i>
+                <input type="text" id="ov-search" placeholder="Search by model / name — e.g. YX-MHL740" autocomplete="off" aria-label="Search products by model">
+                <button type="button" id="ov-search-clear" class="ov-search-clear" style="display:none;" aria-label="Clear search"><i class="bi bi-x-lg"></i></button>
               </div>
               <div id="product-grid" class="thumb-grid"><!-- rendered from products.json --></div>
               <nav class="ov-pager" id="ov-pager" aria-label="Products pagination"></nav>
@@ -623,6 +634,11 @@
       var currentList = [];
       var currentPage = 1;
       var pager = document.getElementById('ov-pager');
+      var stateQuery = '';
+      var stateCat = null;
+      var searchInput = document.getElementById('ov-search');
+      var clearBtn = document.getElementById('ov-search-clear');
+      function syncClear() { if (clearBtn) clearBtn.style.display = (searchInput && searchInput.value) ? 'block' : 'none'; }
 
       function renderCard(p) {
         var a = document.createElement('a');
@@ -698,9 +714,18 @@
       }
 
       function filterBy(text, isSub) {
-        if (!text) { render(allList); return; }
+        stateCat = text ? { text: text, isSub: !!isSub } : null;
+        applyFilter();
+      }
+
+      function applyFilter() {
+        var q = (stateQuery || '').toLowerCase();
         var list = allList.filter(function (p) {
-          return isSub ? (p.subcategory === text) : (p.category === text);
+          var okCat = true;
+          if (stateCat) okCat = stateCat.isSub ? (p.subcategory === stateCat.text) : (p.category === stateCat.text);
+          var okQ = true;
+          if (q) okQ = ((p.model || '').toLowerCase().indexOf(q) > -1) || ((p.name || '').toLowerCase().indexOf(q) > -1);
+          return okCat && okQ;
         });
         render(list);
       }
@@ -720,9 +745,24 @@
           if (ov) ov.scrollIntoView({ behavior: 'smooth', block: 'start' });
         });
       }
+      if (searchInput) {
+        searchInput.addEventListener('input', function () {
+          stateQuery = (searchInput.value || '').trim();
+          currentPage = 1;
+          applyFilter();
+          syncClear();
+        });
+        if (clearBtn) clearBtn.addEventListener('click', function () {
+          searchInput.value = ''; stateQuery = ''; currentPage = 1;
+          applyFilter(); syncClear(); searchInput.focus();
+        });
+      }
+
       if (btnAll) {
         btnAll.addEventListener('click', function () {
-          render(allList);
+          stateCat = null; stateQuery = '';
+          if (searchInput) { searchInput.value = ''; syncClear(); }
+          applyFilter();
           if (sidebar) sidebar.querySelectorAll('a').forEach(function (a) { a.classList.remove('active'); });
         });
       }
@@ -732,7 +772,10 @@
         .then(function (list) {
           if (!Array.isArray(list) || list.length === 0) throw new Error('empty');
           allList = list;
-          render(list);
+          var qp = null;
+          try { qp = new URLSearchParams(location.search).get('q'); } catch (e) {}
+          if (qp && searchInput) { searchInput.value = qp; stateQuery = qp.trim(); syncClear(); }
+          applyFilter();
         })
         .catch(function () {
           if (count) count.textContent = '0 models';
