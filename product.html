@@ -9,7 +9,7 @@
   <meta content="Stage lighting product details and specifications from Guangzhou Yuexin Lighting Co., Ltd. Moving heads, LED wash and effect lights, lasers, fog machines, follow spots and DMX consoles with OEM/ODM support." name="description">
   <meta content="stage lighting, moving head light, LED wash light, LED effect light, laser light, fog machine, DMX console, follow spot, LED movies light, stage lighting factory" name="keywords">
   <link rel="canonical" href="https://www.yuexin-light.com/product.html">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="robots" content="noindex, follow">
 
   <!-- Open Graph -->
   <meta property="og:type" content="product">
@@ -440,17 +440,18 @@
           <li><a class="nav-link scrollto" href="index.html#about">About</a></li>
           <li class="dropdown"><a href="products.html" class="active"><span>Products</span> <i class="bi bi-chevron-down"></i></a>
             <ul>
-              <li><a href="#products-overview">Moving Head Light</a></li>
-              <li><a href="#products-overview">LED Wash Light</a></li>
-              <li><a href="#products-overview">LED Effect Light</a></li>
-              <li><a href="#products-overview">LED Laser Light</a></li>
-              <li><a href="#products-overview">Fog Machine</a></li>
-              <li><a href="#products-overview">LED Movies Light</a></li>
-              <li><a href="#products-overview">Follow Spot Light</a></li>
-              <li><a href="#products-overview">DMX Console</a></li>
-              <li><a href="#products-overview">Accessories</a></li>
+              <li><a href="moving-head-light.html">Moving Head Light</a></li>
+              <li><a href="led-wash-light.html">LED Wash Light</a></li>
+              <li><a href="led-effect-light.html">LED Effect Light</a></li>
+              <li><a href="led-laser-light.html">LED Laser Light</a></li>
+              <li><a href="fog-machine.html">Fog Machine</a></li>
+              <li><a href="led-movies-light.html">LED Movies Light</a></li>
+              <li><a href="products.html">Follow Spot Light</a></li>
+              <li><a href="dmx-console.html">DMX Console</a></li>
+              <li><a href="accessories.html">Accessories</a></li>
             </ul>
           </li>
+          <li><a class="nav-link" href="guides.html">Guides</a></li>
           <li><a class="nav-link scrollto" href="index.html#services">Why Us</a></li>
           <li><a class="nav-link scrollto" href="index.html#portfolio">Gallery</a></li>
           <li><a class="nav-link scrollto" href="index.html#contact">Contact</a></li>
@@ -541,6 +542,7 @@
               <li><i class="bx bx-chevron-right"></i> <a href="index.html#about">About Us</a></li>
               <li><i class="bx bx-chevron-right"></i> <a href="products.html">Products</a></li>
               <li><i class="bx bx-chevron-right"></i> <a href="index.html#portfolio">Gallery</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="guides.html">Buying Guides</a></li>
               <li><i class="bx bx-chevron-right"></i> <a href="index.html#contact">Contact</a></li>
             </ul>
           </div>
@@ -662,6 +664,7 @@
     (function () {
       var params = new URLSearchParams(window.location.search);
       var model = (params.get('model') || '').toUpperCase();
+      if (model) { try { window.location.replace(model.toLowerCase() + '.html'); return; } catch (e) {} }
 
       function esc(s){ var d=document.createElement('div'); d.textContent=(s==null?'':s); return d.innerHTML; }
 
