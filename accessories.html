@@ -31,7 +31,7 @@
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/style.css?v=20261226" rel="stylesheet">
   <link href="assets/css/catalog.css" rel="stylesheet">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "name": "Accessories", "url": "https://www.yuexin-light.com/accessories.html", "description": "Factory-direct accessories from Guangzhou Yuexin Lighting: 10 models. The right accessories keep fixtures safe, powered and protected. Yuexin Lighting supplie", "isPartOf": {"@type": "WebSite", "url": "https://www.yuexin-light.com/", "name": "Yuexin Light"}}, {"@type": "ItemList", "name": "Accessories", "numberOfItems": 10, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://www.yuexin-light.com/yx-lc30.html", "name": "40-60mm Stage Light Clamp Hook (30KG Load, Stainless Steel) (YX-LC30)"}, {"@type": "ListItem", "position": 2, "url": "https://www.yuexin-light.com/yx-lc11.html", "name": "Foldable Light Hook for Moving Head Light (YX-LC11) (YX-LC11)"}, {"@type": "ListItem", "position": 3, "url": "https://www.yuexin-light.com/yx-sk01.html", "name": "Sparkle Bag Spark Powder (Composite Titanium Metal Powder, 200g) (YX-SK01)"}, {"@type": "ListItem", "position": 4, "url": "https://www.yuexin-light.com/yx-cable06.html", "name": "1.5m PowerCon AC Power Cord Extend Cable (3×1mm², Male-Female) (YX-Cable06)"}, {"@type": "ListItem", "position": 5, "url": "https://www.yuexin-light.com/yx-cable08.html", "name": "1.5m Powercon Cable with Plug (RVVP Copper, USA/EU/AU/UK) (YX-Cable08)"}, {"@type": "ListItem", "position": 6, "url": "https://www.yuexin-light.com/yx-cable10.html", "name": "5ft 3-Pin PowerCon DMX Combo Cable (PVC, Copper) (YX-Cable10)"}, {"@type": "ListItem", "position": 7, "url": "https://www.yuexin-light.com/yx-cr04.html", "name": "Rain Cover for LED PAR Light (420D Oxford Cloth, Black) (YX-CR04)"}, {"@type": "ListItem", "position": 8, "url": "https://www.yuexin-light.com/yx-cr02.html", "name": "Rain Cover for Moving Head Light (420D Oxford Cloth, Black) (YX-CR02)"}, {"@type": "ListItem", "position": 9, "url": "https://www.yuexin-light.com/yx-cr01.html", "name": "Rain Cover for LED PAR Light (420D Oxford Cloth, Transparent) (YX-CR01)"}, {"@type": "ListItem", "position": 10, "url": "https://www.yuexin-light.com/yx-cr03.html", "name": "Rain Cover for Moving Head Light (420D Oxford Cloth, Transparent) (YX-CR03)"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.yuexin-light.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.yuexin-light.com/products.html"}, {"@type": "ListItem", "position": 3, "name": "Accessories", "item": "https://www.yuexin-light.com/accessories.html"}]}]}</script>
 </head>
@@ -43,6 +43,16 @@
 
       <div class="logo">
         <a href="index.html"><img src="assets/img/logo.png" alt="Yuexin Lighting" class="img-fluid" style="height:42px;width:auto;"></a>
+      </div>
+
+      <div class="header-search" id="headerSearch">
+        <form class="header-search-form" action="products.html" method="get" role="search">
+          <i class="bi bi-search header-search-icon" aria-hidden="true"></i>
+          <input type="text" name="q" id="headerSearchInput" placeholder="Search model or keyword" aria-label="Search products by model or keyword" autocomplete="off" spellcheck="false">
+          <button type="button" class="header-search-clear" aria-label="Clear search" hidden><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+        </form>
+        <button type="button" class="header-search-toggle" aria-label="Open search" aria-expanded="false"><i class="bi bi-search" aria-hidden="true"></i></button>
+        <div class="header-search-results" id="headerSearchResults" role="listbox" hidden></div>
       </div>
 
       <nav id="navbar" class="navbar">
@@ -173,5 +183,6 @@
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/search.js?v=20261226"></script>
 </body>
 </html>

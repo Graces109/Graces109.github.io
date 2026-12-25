@@ -31,7 +31,7 @@
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/style.css?v=20261226" rel="stylesheet">
   <link href="assets/css/catalog.css" rel="stylesheet">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "name": "LED Movies Light", "url": "https://www.yuexin-light.com/led-movies-light.html", "description": "Factory-direct led movies light from Guangzhou Yuexin Lighting: 13 models. Film, TV, theatre and live broadcast need accurate colour, flicker-free dimming and", "isPartOf": {"@type": "WebSite", "url": "https://www.yuexin-light.com/", "name": "Yuexin Light"}}, {"@type": "ItemList", "name": "LED Movies Light", "numberOfItems": 13, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://www.yuexin-light.com/yx-p300z.html", "name": "300W Rainproof Focus Surface Light (High CRI LED, IP56) (YX-P300Z)"}, {"@type": "ListItem", "position": 2, "url": "https://www.yuexin-light.com/yx-bl0450.html", "name": "4x 50W Four-Eye Blinder Light (Dual Color COB, DMX512) (YX-BL0450)"}, {"@type": "ListItem", "position": 3, "url": "https://www.yuexin-light.com/yx-ba0450.html", "name": "4x 50W Four-Eye Blinder Light (Single Color COB, DMX512) (YX-BA0450)"}, {"@type": "ListItem", "position": 4, "url": "https://www.yuexin-light.com/yx-bl200.html", "name": "2x 200W COB LED Blinder Light (Warm/Cool White, DMX512) (YX-BL200)"}, {"@type": "ListItem", "position": 5, "url": "https://www.yuexin-light.com/yx-b4100.html", "name": "400W Waterproof Audience Light (4x100W COB, IP65) (YX-B4100)"}, {"@type": "ListItem", "position": 6, "url": "https://www.yuexin-light.com/yx-sp200w.html", "name": "200W LED Spotlight (High Brightness, DMX512) (YX-SP200W)"}, {"@type": "ListItem", "position": 7, "url": "https://www.yuexin-light.com/yx-sp300w.html", "name": "300W LED Fresnel Spotlight (COB, DMX512) (YX-SP300W)"}, {"@type": "ListItem", "position": 8, "url": "https://www.yuexin-light.com/yx-fp200w.html", "name": "200W Profile Stage Light (LED Imaging Light, DMX512) (YX-FP200W)"}, {"@type": "ListItem", "position": 9, "url": "https://www.yuexin-light.com/yx-pf300w.html", "name": "300W COB Profile Stage Light (LED Imaging Light, DMX512) (YX-PF300W)"}, {"@type": "ListItem", "position": 10, "url": "https://www.yuexin-light.com/yx-pw200.html", "name": "200W LED Profile Light (COB, 3200K/5600K, DMX512) (YX-PW200)"}, {"@type": "ListItem", "position": 11, "url": "https://www.yuexin-light.com/yx-prgbw200.html", "name": "200W LED Zoom Profile Light (RGBW COB, DMX512) (YX-PRGBW200)"}, {"@type": "ListItem", "position": 12, "url": "https://www.yuexin-light.com/yx-ta432.html", "name": "300W LED Flat Studio Light (432 LEDs, High CRI, DMX512) (YX-TA432)"}, {"@type": "ListItem", "position": 13, "url": "https://www.yuexin-light.com/yx-ta300.html", "name": "300W LED Flat Studio Light (1820 SMD LEDs, High CRI, DMX512) (YX-TA300)"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.yuexin-light.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.yuexin-light.com/products.html"}, {"@type": "ListItem", "position": 3, "name": "LED Movies Light", "item": "https://www.yuexin-light.com/led-movies-light.html"}]}]}</script>
 </head>
@@ -43,6 +43,16 @@
 
       <div class="logo">
         <a href="index.html"><img src="assets/img/logo.png" alt="Yuexin Lighting" class="img-fluid" style="height:42px;width:auto;"></a>
+      </div>
+
+      <div class="header-search" id="headerSearch">
+        <form class="header-search-form" action="products.html" method="get" role="search">
+          <i class="bi bi-search header-search-icon" aria-hidden="true"></i>
+          <input type="text" name="q" id="headerSearchInput" placeholder="Search model or keyword" aria-label="Search products by model or keyword" autocomplete="off" spellcheck="false">
+          <button type="button" class="header-search-clear" aria-label="Clear search" hidden><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+        </form>
+        <button type="button" class="header-search-toggle" aria-label="Open search" aria-expanded="false"><i class="bi bi-search" aria-hidden="true"></i></button>
+        <div class="header-search-results" id="headerSearchResults" role="listbox" hidden></div>
       </div>
 
       <nav id="navbar" class="navbar">
@@ -173,5 +183,6 @@
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/search.js?v=20261226"></script>
 </body>
 </html>

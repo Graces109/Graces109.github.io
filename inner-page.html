@@ -27,7 +27,7 @@
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/style.css?v=20261226" rel="stylesheet">
 
   <!-- =======================================================
   * Template Name: Alstar - v4.9.1
@@ -47,6 +47,16 @@
         <h1><a href="index.html">Alstar</a></h1>
         <!-- Uncomment below if you prefer to use an image logo -->
         <!-- <a href="index.html"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
+      </div>
+
+      <div class="header-search" id="headerSearch">
+        <form class="header-search-form" action="products.html" method="get" role="search">
+          <i class="bi bi-search header-search-icon" aria-hidden="true"></i>
+          <input type="text" name="q" id="headerSearchInput" placeholder="Search model or keyword" aria-label="Search products by model or keyword" autocomplete="off" spellcheck="false">
+          <button type="button" class="header-search-clear" aria-label="Clear search" hidden><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+        </form>
+        <button type="button" class="header-search-toggle" aria-label="Open search" aria-expanded="false"><i class="bi bi-search" aria-hidden="true"></i></button>
+        <div class="header-search-results" id="headerSearchResults" role="listbox" hidden></div>
       </div>
 
       <nav id="navbar" class="navbar">
@@ -194,6 +204,7 @@
 
   <!-- Template Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/search.js?v=20261226"></script>
 
 </body>
 

@@ -31,7 +31,7 @@
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/style.css?v=20261226" rel="stylesheet">
   <link href="assets/css/catalog.css" rel="stylesheet">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Beam vs Spot vs Wash Moving Head: What Is the Difference?", "description": "Beam, spot and wash moving heads explained: beam angle, optics, gobos, prisms and typical uses, plus when a 3-in-1 hybrid fixture saves money. Examples from Yuexin Lighting.", "datePublished": "2026-12-21T08:00:00+08:00", "dateModified": "2026-12-21T08:00:00+08:00", "inLanguage": "en", "author": {"@type": "Organization", "name": "Guangzhou Yuexin Lighting Co., Ltd.", "url": "https://www.yuexin-light.com/"}, "publisher": {"@type": "Organization", "name": "Yuexin Light", "logo": {"@type": "ImageObject", "url": "https://www.yuexin-light.com/assets/img/logo.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.yuexin-light.com/beam-spot-wash-moving-head-difference.html"}, "image": ["https://www.yuexin-light.com/assets/img/slide/slide-1.jpg"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.yuexin-light.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.yuexin-light.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "Beam vs Spot vs Wash Moving Head: What Is the Difference?", "item": "https://www.yuexin-light.com/beam-spot-wash-moving-head-difference.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is a beam or wash moving head better for a club?", "acceptedAnswer": {"@type": "Answer", "text": "Both are usually needed: beam moving heads create the sharp aerial looks that define club lighting, while wash moving heads colour the stage, dance floor and audience. If the budget allows only one type, a 3-in-1 hybrid gives a usable beam, spot and wash from every fixture."}}, {"@type": "Question", "name": "Can a spot moving head be used as a wash?", "acceptedAnswer": {"@type": "Answer", "text": "A spot can zoom out and cover a wider area, but its output is concentrated on the centre and its lens is designed for patterns, so a dedicated multi-lens wash gives a wider and more even colour field. Hybrid 3-in-1 fixtures bridge the gap."}}, {"@type": "Question", "name": "What is a profile moving head used for?", "acceptedAnswer": {"@type": "Answer", "text": "Profiles add framing shutters that cut the beam edges sharply, plus CMY/CTO colour mixing and zoom. They are used in theatre, TV studios, opera and corporate stages where light must be precisely shaped and kept off screens or walls."}}]}]}</script>
 </head>
@@ -43,6 +43,16 @@
 
       <div class="logo">
         <a href="index.html"><img src="assets/img/logo.png" alt="Yuexin Lighting" class="img-fluid" style="height:42px;width:auto;"></a>
+      </div>
+
+      <div class="header-search" id="headerSearch">
+        <form class="header-search-form" action="products.html" method="get" role="search">
+          <i class="bi bi-search header-search-icon" aria-hidden="true"></i>
+          <input type="text" name="q" id="headerSearchInput" placeholder="Search model or keyword" aria-label="Search products by model or keyword" autocomplete="off" spellcheck="false">
+          <button type="button" class="header-search-clear" aria-label="Clear search" hidden><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+        </form>
+        <button type="button" class="header-search-toggle" aria-label="Open search" aria-expanded="false"><i class="bi bi-search" aria-hidden="true"></i></button>
+        <div class="header-search-results" id="headerSearchResults" role="listbox" hidden></div>
       </div>
 
       <nav id="navbar" class="navbar">
@@ -186,5 +196,6 @@
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/search.js?v=20261226"></script>
 </body>
 </html>

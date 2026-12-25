@@ -31,7 +31,7 @@
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/style.css?v=20261226" rel="stylesheet">
   <link href="assets/css/catalog.css" rel="stylesheet">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "name": "LED Wash Light", "url": "https://www.yuexin-light.com/led-wash-light.html", "description": "Factory-direct led wash light from Guangzhou Yuexin Lighting: 12 models. LED wash lights spread an even field of colour across stages, dance floors, walls and", "isPartOf": {"@type": "WebSite", "url": "https://www.yuexin-light.com/", "name": "Yuexin Light"}}, {"@type": "ItemList", "name": "LED Wash Light", "numberOfItems": 12, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://www.yuexin-light.com/yx-p1915z.html", "name": "19×15W Zoom Wash LED Par Light with Ring (YX-P1915Z)"}, {"@type": "ListItem", "position": 2, "url": "https://www.yuexin-light.com/yx-p350.html", "name": "350W Waterproof Spotlight with Soft Light – Freely Assembled Type (YX-P350)"}, {"@type": "ListItem", "position": 3, "url": "https://www.yuexin-light.com/yx-pt200.html", "name": "200W Zoom with CTO & Ring Par Light (YX-PT200)"}, {"@type": "ListItem", "position": 4, "url": "https://www.yuexin-light.com/yx-p7020.html", "name": "7×20W Waterproof LED Par Light Freely Splicable Housing (YX-P7020)"}, {"@type": "ListItem", "position": 5, "url": "https://www.yuexin-light.com/yx-rtp60.html", "name": "Transformers 60W Waterproof Single Retro Light (YX-RTP60)"}, {"@type": "ListItem", "position": 6, "url": "https://www.yuexin-light.com/yx-p2410.html", "name": "24×10W Outdoor LED Par Light (YX-P2410)"}, {"@type": "ListItem", "position": 7, "url": "https://www.yuexin-light.com/yx-p5403z.html", "name": "54×3W Outdoor LED Par Wash Light (YX-P5403Z)"}, {"@type": "ListItem", "position": 8, "url": "https://www.yuexin-light.com/yx-bp0615.html", "name": "6×18W Battery Par Light (YX-BP0615)"}, {"@type": "ListItem", "position": 9, "url": "https://www.yuexin-light.com/yx-bp0415.html", "name": "4×15W Battery Par Light (YX-BP0415)"}, {"@type": "ListItem", "position": 10, "url": "https://www.yuexin-light.com/yx-bps0615.html", "name": "6×15W Battery Par Light (YX-BPS0615)"}, {"@type": "ListItem", "position": 11, "url": "https://www.yuexin-light.com/yx-t4812.html", "name": "48×4W Double-Row Wall Washer Light (YX-T4812)"}, {"@type": "ListItem", "position": 12, "url": "https://www.yuexin-light.com/yx-pt200a.html", "name": "200W LED Par Surface Light with 3D Stereoscopic Phantom (YX-PT200A)"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.yuexin-light.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.yuexin-light.com/products.html"}, {"@type": "ListItem", "position": 3, "name": "LED Wash Light", "item": "https://www.yuexin-light.com/led-wash-light.html"}]}]}</script>
 </head>
@@ -43,6 +43,16 @@
 
       <div class="logo">
         <a href="index.html"><img src="assets/img/logo.png" alt="Yuexin Lighting" class="img-fluid" style="height:42px;width:auto;"></a>
+      </div>
+
+      <div class="header-search" id="headerSearch">
+        <form class="header-search-form" action="products.html" method="get" role="search">
+          <i class="bi bi-search header-search-icon" aria-hidden="true"></i>
+          <input type="text" name="q" id="headerSearchInput" placeholder="Search model or keyword" aria-label="Search products by model or keyword" autocomplete="off" spellcheck="false">
+          <button type="button" class="header-search-clear" aria-label="Clear search" hidden><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+        </form>
+        <button type="button" class="header-search-toggle" aria-label="Open search" aria-expanded="false"><i class="bi bi-search" aria-hidden="true"></i></button>
+        <div class="header-search-results" id="headerSearchResults" role="listbox" hidden></div>
       </div>
 
       <nav id="navbar" class="navbar">
@@ -173,5 +183,6 @@
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/search.js?v=20261226"></script>
 </body>
 </html>

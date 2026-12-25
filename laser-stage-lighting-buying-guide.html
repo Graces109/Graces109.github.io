@@ -31,7 +31,7 @@
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/style.css?v=20261226" rel="stylesheet">
   <link href="assets/css/catalog.css" rel="stylesheet">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Laser Stage Lighting Buying Guide: Power, ILDA/DMX, Scanners & Safety", "description": "How to buy stage laser lights: 2W to 30W RGB lasers, ILDA vs DMX control, 40KPPS scanners, indoor vs IP65 outdoor models, laser classes and safety rules.", "datePublished": "2026-12-21T08:00:00+08:00", "dateModified": "2026-12-21T08:00:00+08:00", "inLanguage": "en", "author": {"@type": "Organization", "name": "Guangzhou Yuexin Lighting Co., Ltd.", "url": "https://www.yuexin-light.com/"}, "publisher": {"@type": "Organization", "name": "Yuexin Light", "logo": {"@type": "ImageObject", "url": "https://www.yuexin-light.com/assets/img/logo.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.yuexin-light.com/laser-stage-lighting-buying-guide.html"}, "image": ["https://www.yuexin-light.com/assets/img/slide/slide-1.jpg"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.yuexin-light.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.yuexin-light.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "Laser Stage Lighting Buying Guide: Power, ILDA/DMX, Scanners & Safety", "item": "https://www.yuexin-light.com/laser-stage-lighting-buying-guide.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What laser power do I need for a club?", "acceptedAnswer": {"@type": "Answer", "text": "For small clubs and stages a 2W–5W RGB laser is often enough; 8W–15W suits medium clubs, weddings and stages; 20W–30W is aimed at large halls, arenas and outdoor sites. Beam visibility also depends heavily on haze or fog in the air."}}, {"@type": "Question", "name": "What is the difference between ILDA and DMX control on a laser?", "acceptedAnswer": {"@type": "Answer", "text": "DMX512 lets you control basic laser patterns and effects from a lighting console alongside moving heads and lights. ILDA is an analogue interface used with laser software for custom graphics, text, logos and full animation shows. Many lasers support both."}}, {"@type": "Question", "name": "What does KPPS mean on a laser scanner?", "acceptedAnswer": {"@type": "Answer", "text": "KPPS means thousands of points per second — the speed of the galvanometer scanners that draw the laser patterns. 20–30KPPS is adequate for simple beams and patterns, while 40KPPS gives smoother, more detailed animation without visible flicker."}}, {"@type": "Question", "name": "Are outdoor laser lights waterproof?", "acceptedAnswer": {"@type": "Answer", "text": "Only models rated for outdoor use, such as the IP65 YX-LSD20 (20W) and YX-LSD15/YX-LSD30 outdoor RGB lasers. Indoor lasers used outdoors need rain covers and must never get wet, and outdoor lasers still need proper mounting, power protection and local aviation/safety compliance."}}]}]}</script>
 </head>
@@ -43,6 +43,16 @@
 
       <div class="logo">
         <a href="index.html"><img src="assets/img/logo.png" alt="Yuexin Lighting" class="img-fluid" style="height:42px;width:auto;"></a>
+      </div>
+
+      <div class="header-search" id="headerSearch">
+        <form class="header-search-form" action="products.html" method="get" role="search">
+          <i class="bi bi-search header-search-icon" aria-hidden="true"></i>
+          <input type="text" name="q" id="headerSearchInput" placeholder="Search model or keyword" aria-label="Search products by model or keyword" autocomplete="off" spellcheck="false">
+          <button type="button" class="header-search-clear" aria-label="Clear search" hidden><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+        </form>
+        <button type="button" class="header-search-toggle" aria-label="Open search" aria-expanded="false"><i class="bi bi-search" aria-hidden="true"></i></button>
+        <div class="header-search-results" id="headerSearchResults" role="listbox" hidden></div>
       </div>
 
       <nav id="navbar" class="navbar">
@@ -194,5 +204,6 @@
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/search.js?v=20261226"></script>
 </body>
 </html>

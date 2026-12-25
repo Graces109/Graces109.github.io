@@ -31,7 +31,7 @@
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/style.css?v=20261226" rel="stylesheet">
   <link href="assets/css/catalog.css" rel="stylesheet">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Product", "name": "Mini 700W LED Framing Profile Moving Head Light Economy Version", "model": "YX-MHQ700", "sku": "YX-MHQ700", "mpn": "YX-MHQ700", "image": ["https://www.yuexin-light.com/assets/img/products/yx-mhq700.jpg", "https://www.yuexin-light.com/assets/img/products/yx-mhq700-1.jpg", "https://www.yuexin-light.com/assets/img/products/yx-mhq700-2.jpg", "https://www.yuexin-light.com/assets/img/products/yx-mhq700-3.jpg", "https://www.yuexin-light.com/assets/img/products/yx-mhq700-4.jpg"], "description": "Mini 700W LED Framing Profile Moving Head Light Economy Version (YX-MHQ700) from Guangzhou Yuexin Lighting. Mini 700W LED, 652W module, 138mm frontal...", "category": "Moving Head Light > Profile Moving Head Light", "brand": {"@type": "Brand", "name": "Yuexin Light"}, "manufacturer": {"@type": "Organization", "@id": "https://www.yuexin-light.com/#organization", "name": "Guangzhou Yuexin Lighting Co., Ltd.", "alternateName": "Yuexin Light", "url": "https://www.yuexin-light.com/"}, "url": "https://www.yuexin-light.com/yx-mhq700.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.yuexin-light.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.yuexin-light.com/products.html"}, {"@type": "ListItem", "position": 3, "name": "Moving Head Light", "item": "https://www.yuexin-light.com/moving-head-light.html"}, {"@type": "ListItem", "position": 4, "name": "Mini 700W LED Framing Profile Moving Head Light Economy Version (YX-MHQ700)", "item": "https://www.yuexin-light.com/yx-mhq700.html"}]}]}</script>
 </head>
@@ -43,6 +43,16 @@
 
       <div class="logo">
         <a href="index.html"><img src="assets/img/logo.png" alt="Yuexin Lighting" class="img-fluid" style="height:42px;width:auto;"></a>
+      </div>
+
+      <div class="header-search" id="headerSearch">
+        <form class="header-search-form" action="products.html" method="get" role="search">
+          <i class="bi bi-search header-search-icon" aria-hidden="true"></i>
+          <input type="text" name="q" id="headerSearchInput" placeholder="Search model or keyword" aria-label="Search products by model or keyword" autocomplete="off" spellcheck="false">
+          <button type="button" class="header-search-clear" aria-label="Clear search" hidden><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+        </form>
+        <button type="button" class="header-search-toggle" aria-label="Open search" aria-expanded="false"><i class="bi bi-search" aria-hidden="true"></i></button>
+        <div class="header-search-results" id="headerSearchResults" role="listbox" hidden></div>
       </div>
 
       <nav id="navbar" class="navbar">
@@ -193,6 +203,7 @@
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/search.js?v=20261226"></script>
   <script>
     (function () {
       var main = document.getElementById('pd-main-img');

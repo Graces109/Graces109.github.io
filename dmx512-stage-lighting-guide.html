@@ -31,7 +31,7 @@
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/style.css?v=20261226" rel="stylesheet">
   <link href="assets/css/catalog.css" rel="stylesheet">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "DMX512 Guide: Channels, Universes, Cables & How to Control Stage Lights", "description": "Learn how DMX512 works: 512 channels per universe, fixture addressing, 3-pin and 5-pin cables, daisy chains, termination, splitters, wireless DMX and how to choose a DMX console.", "datePublished": "2026-12-21T08:00:00+08:00", "dateModified": "2026-12-21T08:00:00+08:00", "inLanguage": "en", "author": {"@type": "Organization", "name": "Guangzhou Yuexin Lighting Co., Ltd.", "url": "https://www.yuexin-light.com/"}, "publisher": {"@type": "Organization", "name": "Yuexin Light", "logo": {"@type": "ImageObject", "url": "https://www.yuexin-light.com/assets/img/logo.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.yuexin-light.com/dmx512-stage-lighting-guide.html"}, "image": ["https://www.yuexin-light.com/assets/img/slide/slide-1.jpg"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.yuexin-light.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.yuexin-light.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "DMX512 Guide: Channels, Universes, Cables & How to Control Stage Lights", "item": "https://www.yuexin-light.com/dmx512-stage-lighting-guide.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many DMX channels are in one universe?", "acceptedAnswer": {"@type": "Answer", "text": "A DMX512 universe contains 512 channels, each with a value from 0 to 255. Fixtures are assigned consecutive channels starting from their DMX address, so the total number of channels used equals the sum of the channel counts of all fixtures in that universe."}}, {"@type": "Question", "name": "Can I use a microphone cable for DMX?", "acceptedAnswer": {"@type": "Answer", "text": "No. DMX cable has a 120-ohm characteristic impedance and proper shielding. Microphone cable has a different impedance and can cause flickering, data errors and unstable fixture behaviour, especially on longer runs."}}, {"@type": "Question", "name": "How many fixtures can I connect on one DMX line?", "acceptedAnswer": {"@type": "Answer", "text": "A standard DMX daisy chain supports up to 32 unit loads (devices) and cable runs of about 300 metres. To connect more fixtures or extend distance, use an optically isolated DMX splitter/distributor such as the YX-CL1307A or YX-CL1327, and place a 120-ohm terminator on the last fixture."}}, {"@type": "Question", "name": "What DMX console do I need for 10 moving heads?", "acceptedAnswer": {"@type": "Answer", "text": "If each moving head uses 16–24 channels, 10 fixtures need 160–240 channels, so a 512-channel console such as the YX-CL1308 or YX-CL1317 works. For larger rigs with pixel bars or 3-in-1 fixtures with CMY/CTO, choose a 1024-channel or 4096-parameter console."}}]}]}</script>
 </head>
@@ -43,6 +43,16 @@
 
       <div class="logo">
         <a href="index.html"><img src="assets/img/logo.png" alt="Yuexin Lighting" class="img-fluid" style="height:42px;width:auto;"></a>
+      </div>
+
+      <div class="header-search" id="headerSearch">
+        <form class="header-search-form" action="products.html" method="get" role="search">
+          <i class="bi bi-search header-search-icon" aria-hidden="true"></i>
+          <input type="text" name="q" id="headerSearchInput" placeholder="Search model or keyword" aria-label="Search products by model or keyword" autocomplete="off" spellcheck="false">
+          <button type="button" class="header-search-clear" aria-label="Clear search" hidden><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+        </form>
+        <button type="button" class="header-search-toggle" aria-label="Open search" aria-expanded="false"><i class="bi bi-search" aria-hidden="true"></i></button>
+        <div class="header-search-results" id="headerSearchResults" role="listbox" hidden></div>
       </div>
 
       <nav id="navbar" class="navbar">
@@ -192,5 +202,6 @@
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/search.js?v=20261226"></script>
 </body>
 </html>
